@@ -12,7 +12,7 @@
 # force granting read on /var. Content volume therefore mounts at /ghost/content.
 
 # Base images are pinned by tag + digest as literal FROM lines so Dependabot can bump them.
-FROM ghost:6.78.0@sha256:985ef9f30fb897a29050a9ef956bff1737ff1f2cd955aa5b759b88251f9c8735 AS build
+FROM ghost:6.79.0@sha256:abfa44b1827e514bce3ef1f5e1471bb7c7fd885d9e6316cd648a8b8b883808f0 AS build
 RUN set -eux; \
     cp -a /var/lib/ghost /ghost; \
     cd /ghost; \
